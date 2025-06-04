@@ -1,0 +1,1 @@
+_The magic lantern, the forerunner of the motion picture projector, used light and lenses to project images. ✨Magic Lantern✨ uses code and APIs to project research insights across decades of film history._
