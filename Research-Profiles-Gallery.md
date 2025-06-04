@@ -4,7 +4,7 @@ Research profiles are like specialized lenses for Magic Lantern - each one is ca
 
 ## 🎭 Available Profiles
 
-### Default Profile
+### 🫥 Default Profile
 
 **Best for:** Getting started, general film history research
 
@@ -16,9 +16,9 @@ The balanced, all-purpose profile that treats all sources fairly. Like a wide-an
 
 ***
 
-## 📚 Literary Adaptations Profile
+### 📚 Literary Adaptations Profile
 
-### Profile name: `adaptation-studies`
+**Profile name:** `adaptation-studies`
 
 **Best for:** Tracing relationship between novels/stories and films
 
@@ -32,9 +32,9 @@ This profile is tuned to find mentions of source materials, author attributions,
 
 ***
 
-## 🪧 Labor History Profile
+### 🪧 Labor History Profile
 
-### Profile name: `labor-history`
+**Profile name:** `labor-history`
 
 **Best for:** Uncovering strikes, union activity, and working conditions
 
@@ -52,9 +52,9 @@ Focused on the human side of production - when films were delayed by strikes, wh
 
 ***
 
-## 🎞️ Silent Era Profile
+### 🎞️ Silent Era Profile
 
-### Profile name: `early-cinema`
+**Profile name:** `early-cinema`
 
 **Best for:** Films from 1905-1920
 
@@ -74,9 +74,9 @@ Optimized for the early days when film titles were fluid, release dates uncertai
 
 ***
 
-## 🌾 Regional Reception Profile
+### 🌾 Regional Reception Profile
 
-### Profile name: `regional-reception`
+**Profile name:** `regional-reception`
 
 **Best for:** Understanding how films played outside New York and Los Angeles
 
