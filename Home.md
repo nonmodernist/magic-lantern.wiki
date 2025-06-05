@@ -4,6 +4,7 @@ Welcome! This wiki is the place for extended documentation, research guides, and
 
 ## Quick Links
 - [[Research Profiles Gallery]] 
+- [[Profile Testing Worksheet]]
 - [[Case Studies]]
 - [[Troubleshooting Cookbook]]  
 - [[MHDL Search Tips]]
