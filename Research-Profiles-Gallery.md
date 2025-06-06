@@ -36,9 +36,7 @@ This profile is tuned to find mentions of source materials, author attributions,
 
 **Profile name:** `labor-history`
 
-**Best for:** Uncovering strikes, union activity, and working conditions
-
-> ⚠️ _Experimental - we're still fine-tuning this one!_
+**Best for:** Uncovering strikes, union activity, and working conditions across the film industry
 
 Focused on the human side of production - when films were delayed by strikes, when unions formed, when workers protested conditions.
 
@@ -47,8 +45,9 @@ Focused on the human side of production - when films were delayed by strikes, wh
   - _Variety_ (excellent strike reporting)
   - _Harrison's Reports_ (independent voice, pro-worker stance)
 - **Downplays:** Fan magazines (rarely mentioned labor disputes)
-- **Special searches:** Adds "strike," "union," and "labor" to film and studio searches
+- **Special searches:** Adds "strike against," "picketed," and "labor dispute" to film and studio searches
 - **Example finding:** "If the Churubusco Studios are not closed by its owners as announced on May 30, they will be shut down on June 7 by a strike of its organized employees, members of the technical and manual workers locals of the Picture Production Workers Union (STPC)."
+- See [[Case Study: Labor History & Exhibition]] for more.
 
 ***
 
