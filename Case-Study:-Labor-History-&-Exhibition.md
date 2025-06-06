@@ -10,7 +10,7 @@ The magic search term? **"Picketed"** 🪧
 
 ### The Timeline: A Movement Builds 📅
 
-This wasn't just one random protest. It was a MOVEMENT that built over years:
+This wasn't just one random protest. It was a movement that built over years:
 
 #### Act 1: The MGM Rebellion (1936) 🎭
 
@@ -26,7 +26,7 @@ A strike fund! We love to see it.
 
 #### Act 2: The Paramount Showdown (1937) 🥊
 
-In 1937, Paramount tried to pull a fast one with six big films:
+In 1937, Paramount tried to pull a fast one with six films:
 
 * 'The Count of Luxembourg'
 * 'Artists and Models'
