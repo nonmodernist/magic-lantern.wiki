@@ -81,6 +81,9 @@ By 1961, these tactics had evolved for civil rights, as college students pickete
 
 > "Details of the integration arrangement for the Carolina [a theatre in Chapel Hill, NC] were worked out by the Chapel Hill Human Relations Committee in conferences with W. G. Enloe, Raleigh, N.C. district manager for the ABC-Paramount chain which operates the Chapel  Hill  theatres. The chain owns other theatres in nearby Durham, Raleigh, and Greensboro which also have been picketed, but  there was no announcement concerning a policy change for the other movie houses. Both [movie] houses in Chapel Hill were picketed last spring by a group which called itself the Chapel Hill Committee For Open Movies. The picketing began in January when an effort to integrate the Carolina for a showing of “Porgy and Bess” failed."
 
+***
+
+
 ## Why This Discovery Blew My Mind 🤯
 
 1. **Exhibition was the REAL labor battleground** - Forget studio gates, the theaters were in revolt!
@@ -88,6 +91,9 @@ By 1961, these tactics had evolved for civil rights, as college students pickete
 3. **They called out the real villains** - Executive bonuses! In 1936! 
 4. **Federal courts as strike-breakers** - Paramount ran straight to federal court for injunctions (classic boss move).
 5. **DoJ Spies** - The Justice Department reportedly had people secretly observing what was going on in these theatres and exchanges—TEN YEARS before U.S. v. Paramount Pictures made it to the Supreme Court. 
+
+***
+
 
 ## The Research Magic ✨
 
@@ -98,6 +104,9 @@ What made this search work:
 * Date range flexibility caught the multi-year build-up
 * Consolidating search results for different studios and eras revealed cross-sector patterns
 
+***
+
+
 ## Your Turn! 🎯
 
 What other hidden labor stories are waiting in the archives?
@@ -106,6 +115,10 @@ What other hidden labor stories are waiting in the archives?
 * Regional publications = where the drama lives
 * Look for business disputes using labor language
 * Check multiple years - movements build slowly!
+
+
+***
+
 
 ## The Bottom Line 💫
 
