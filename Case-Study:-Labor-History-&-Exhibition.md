@@ -1,4 +1,4 @@
-# Case Study: "Our Issue Is With the Companies": Uncovering Exhibition Labor History Through Magic Lantern
+# Case Study: "Our Issue Is With the Companies": Uncovering Exhibition Labor History With Magic Lantern
 
 ## How Magic Lantern's Search Profile Strategy Revealed a Hidden History of Theater Rebellion 🎬⚡
 
@@ -14,7 +14,7 @@ This wasn't just one random protest. It was a MOVEMENT that built over years:
 
 #### Act 1: The MGM Rebellion (1936) 🎭
 
-It all started with MGM getting too greedy. From _Film Bulletin_ (December 9, 1936):
+It all started with MGM getting too greedy. From _[Film Bulletin](https://archive.org/details/indepe34film/page/n143/mode/2up?view=theater)_ (December 9, 1936):
 
 > "I. T. O. members in meeting today expressed dissatisfaction with Al Lichtman's speech of the previous day defending the current M-G-M sales policy... They further oppose payments of excessive salaries and bonuses to executives who are not directly occupied in production, believing these excessive salaries are partly responsible for excessive film rentals."
 
@@ -26,7 +26,7 @@ A strike fund! We love to see it.
 
 #### Act 2: The Paramount Showdown (1937) 🥊
 
-In August 1937, Paramount tried to pull a fast one with six big films:
+In 1937, Paramount tried to pull a fast one with six big films:
 
 * 'The Count of Luxembourg'
 * 'Artists and Models'
@@ -35,13 +35,13 @@ In August 1937, Paramount tried to pull a fast one with six big films:
 * 'Souls at Sea'
 * Plus a Marlene Dietrich film directed by Ernst Lubitsch
 
-Paramount wanted to move these from the 1936-37 contracts (where exhibitors had already paid for them) to the NEW 1937-38 contracts. But fresh off their MGM action, exhibitors were strike ready:
+Paramount wanted to move these from the 1936-37 contracts (where exhibitors had already paid for them) to the NEW 1937-38 contracts. But fresh off their MGM action, exhibitors were [strike ready](https://archive.org/details/motionpictureher128unse/page/n855/mode/2up?view=theater):
 
 > "The Philadelphia United Motion Picture Theatre Owners voted to continue indefinitely to refrain from dating Paramount pictures under contract..."
 
 And they didn't just boycott quietly. Court testimony revealed they'd planned to use **airplanes and sound trucks** to shame any theater that dared show Paramount films! ✈️📢
 
-The scale?
+The scale was huge:
 
 * 4,000 independent owners nationwide
 * 3,000+ actively joined the movement
@@ -49,19 +49,19 @@ The scale?
 
 ### Meanwhile, Everyone Else Was Striking Too 🎪
 
-The Magic Lantern labor profile revealed this was happening everywhere:
+The Magic Lantern labor search strategy revealed this was happening everywhere:
 
-**Musicians vs. Theaters (1947):**
+**Musicians vs. Theaters, [1947](https://archive.org/details/motionpictureher1681unse/page/n493/mode/2up?view=theater):**
 
 > "The [Cox] theatre is being picketed by members of Local No. 1, American Federation of Musicians..."
 
-**Projectionists vs. Fox (1939):**
+**Projectionists vs. Fox, [1939](https://archive.org/details/motionpictureher137unse/page/n757/mode/2up?view=theater):**
 
 > "The Fox theatre and six neighborhood and suburban houses in St. Louis are being picketed by Local 143, projectionists."
 
-**Tokyo Gets Creative, 1946 🇯🇵:**
+**Tokyo Gets Creative, [1946](https://archive.org/details/filmdaily89wids/page/n657/mode/2up) 🇯🇵:**
 
-When the bosses told 5,000 theatre employees that they weren't giving out cost-of-living adjustments,
+When the bosses told 5,000 Toho employees that they weren't giving out cost-of-living adjustments,
 
 > "The workers didn't strike. They merely threw open the doors of four of Tokyo's largest film houses and gave free shows at the expense of the boss in his own theaters to win public sympathy."
 
@@ -69,7 +69,7 @@ FREE MOVIES as a strike tactic! 🎟️✨
 
 ### Labor as Content Police 👮‍♀️
 
-They even organized boycotts of anti-union films! From 1939:
+They even organized boycotts of anti-union films! From [1939](https://archive.org/details/boxofficejulsep135unse/page/n1211/mode/2up?view=theater):
 
 > "'Our Leading Citizen' has been condemned as unfair to labor unions by the executive board of the local central labor council, representing 40 unions."
 
@@ -77,7 +77,7 @@ They even organized boycotts of anti-union films! From 1939:
 
 ### The Civil Rights Evolution 🌟
 
-By 1961, these tactics had evolved for civil rights, as college students picketed movie theatres that tried to remain segregated in a post-Brown v. Board world:
+By [1961](https://archive.org/details/motionpictureexh66jaye/page/n405/mode/2up?view=theater), these tactics had evolved for civil rights, as college students picketed movie theatres that tried to remain segregated in a post-_Brown v. Board_ world:
 
 > "Details of the integration arrangement for the Carolina [a theatre in Chapel Hill, NC] were worked out by the Chapel Hill Human Relations Committee in conferences with W. G. Enloe, Raleigh, N.C. district manager for the ABC-Paramount chain which operates the Chapel  Hill  theatres. The chain owns other theatres in nearby Durham, Raleigh, and Greensboro which also have been picketed, but  there was no announcement concerning a policy change for the other movie houses. Both [movie] houses in Chapel Hill were picketed last spring by a group which called itself the Chapel Hill Committee For Open Movies. The picketing began in January when an effort to integrate the Carolina for a showing of “Porgy and Bess” failed."
 
@@ -94,7 +94,6 @@ By 1961, these tactics had evolved for civil rights, as college students pickete
 
 ***
 
-
 ## The Research Magic ✨
 
 What made this search work:
@@ -105,7 +104,6 @@ What made this search work:
 * Consolidating search results for different studios and eras revealed cross-sector patterns
 
 ***
-
 
 ## Your Turn! 🎯
 
@@ -131,7 +129,7 @@ Magic Lantern didn't just find labor disputes - it revealed that independent the
 
 And Paramount's president claiming the boycott would only cost "$10,000"? Sure, bud. That's why you ran to federal court for emergency injunctions! 😂
 
-_Ready to discover your own forgotten revolution? Fire up Magic Lantern and let's see what labor stories you can uncover! 🚀_
+_Ready to discover your own forgotten revolution? Fire up Magic Lantern and let's see what labor stories you can uncover in the archives! 🚀_
 
 ***
 
