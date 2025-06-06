@@ -62,7 +62,7 @@
 ### Better Output Options
 
 - [ ] Add markdown report generation (started this in `saveResults`!)
-- [ ] Create a "highlights only" output with just the treasures
+- [ ] Create a "highlights only" output with just the best stuff
 - [ ] Add CSV export for quantitative analysis
 - [ ] Generate citation-ready bibliography format
 
@@ -77,7 +77,6 @@
 
 - [ ] Add screenshots of sample outputs to README
 - [ ] Write a "Quick Wins" guide showing how to get great results fast
-- [ ] Document the treasure detection algorithm
 
 ## 🚀 Future Features (Lower Priority)
 ### Advanced Search Capabilities
@@ -107,7 +106,7 @@
 ### Code Quality
 
 - [ ] Refactor the main class - it's getting quite large
-**- [ ] Move hardcoded values to configuration**
+- [ ] Move hardcoded values to configuration
 - [ ] Add TypeScript types for better IDE support?
 
 ### Performance
