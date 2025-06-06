@@ -14,7 +14,7 @@
  - Which strategies find the most results?
  - Are publication weights actually improving relevant results?
  - Do date ranges need adjustment per profile?
-- [ ] Refine the experimental labor-history profile based on test results
+- [x] Refine the experimental labor-history profile based on test results
 - [x] Create a "[[profile testing worksheet]]" to systematically evaluate each profile
 - [ ] Add more nuanced weights to early-cinema profile (currently most pubs weighted the same)
 
@@ -69,13 +69,12 @@
 ### Error Handling & Resilience
 
 - [ ] Add better recovery from network timeouts
-- [ ] Implement the interim saves properly (currently untested)
+- [ ] Test interim saves properly (currently running but untested)
 - [ ] Add a resume capability for interrupted corpus runs
 - [ ] Better error messages when Lantern is down
 
 ### Documentation & Examples
 
-- [ ] Create the promised `EXAMPLES.md` with real use cases
 - [ ] Add screenshots of sample outputs to README
 - [ ] Write a "Quick Wins" guide showing how to get great results fast
 - [ ] Document the treasure detection algorithm
@@ -85,14 +84,14 @@
 
 - [ ] Implement pagination to get more results (currently limited to first page - but be careful, some searches have tens of thousands of results)
 - [ ] Add parallel search execution? (carefully, respecting rate limits)
-- [ ] Create a "deep dive" mode that follows citations/references
+- [ ] Create a "deep dive" mode that follows citations/references?
 - [ ] Add cross-film analysis (finding connections between films)
 
 ### Integration Features
 
 - [ ] Zotero export format
 - [ ] Direct Internet Archive full page viewing
-- [ ] Integration with other MHDL tools/APIs
+- [ ] Integration with other tools & APIs
  - Use MHDL API to query what's held in the library for improvements
  - Use IA API for ??? something
 - [ ] Export to timeline visualization tools
@@ -107,7 +106,6 @@
 ## 📝 Maintenance & Architecture
 ### Code Quality
 
-- [ ] Add the mentioned unit tests for strategy generation
 - [ ] Refactor the main class - it's getting quite large
 **- [ ] Move hardcoded values to configuration**
 - [ ] Add TypeScript types for better IDE support?
@@ -116,13 +114,14 @@
 
 - [ ] Profile memory usage during large corpus runs
 - [ ] Optimize deduplication algorithm
+ - [ ] Figure out how to track/dedupe syndicated content
 - [ ] Consider caching API responses
 - [ ] Add configurable parallel processing?
 
 ## 💡 Research & Experimentation
 ### New Profile Ideas
 
-- [ ] Create profiles for specific studios
+- [ ] Create profiles for specific studios?
 - [ ] Era-specific profiles (pre-code, WWII, etc.)?
 - [ ] Genre-specific profiles
 - [ ] Create a "discovery mode" profile for exploratory research
