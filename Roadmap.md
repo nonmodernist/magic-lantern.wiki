@@ -58,7 +58,7 @@
 - [ ] Log searches that find 0 results with their strategies
 - [ ] Track publication frequency to suggest weight adjustments
 - [ ] Identify films that get very few results and analyze why
-- [ ] Build a "profile performance dashboard" showing success rates
+- [ ] Build a "profile performance dashboard" showing success rates - what does success look like?
 
 ## 🌟 Quality of Life Improvements
 ### Better Output Options
@@ -67,7 +67,7 @@
 - [ ] Create a "highlights only" output with just the best stuff
 - [ ] Add CSV export for quantitative analysis
 - [ ] Generate citation-ready bibliography format
-- [ ] Remove content analysis from main - it just doesn't work well enough to be worth it
+- [x] ~~Remove content analysis from main - it just doesn't work well enough to be worth it~~
 
 ### Error Handling & Resilience
 
@@ -91,7 +91,7 @@
 ### Integration Features
 
 - [ ] Zotero export format
-- [ ] Direct Internet Archive full page viewing
+- [ ] Direct Internet Archive full page viewing?
 - [ ] Integration with other tools & APIs
  - Use MHDL API to query what's new
  - Use IA API for ??? something
@@ -115,7 +115,7 @@
 
 - [ ] Profile memory usage during large corpus runs
 - [ ] Optimize deduplication algorithm
- - [ ] Figure out how to track/dedupe syndicated content
+- [ ] Figure out how to track/dedupe syndicated content
 - [ ] Consider caching API responses
 - [ ] Add configurable parallel processing?
 
