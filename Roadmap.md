@@ -1,12 +1,15 @@
 # Something like a roadmap
 
 ## 🎯 High Priority: Pattern & Profile Refinement
-### Publication Pattern Improvements
+### Publication Pattern Improvements - begun 2025-06-06
 
 - [ ] Audit `base-patterns.js` against actual Lantern item IDs to catch missed publications
+ - [x] start with 5 high weighted publications
+ - [ ] continue with the next 5 high weighted publications
+ - Test regex patterns with edge cases (abbreviated titles, OCR errors in IDs) - doing as I audit
+ - Document which patterns catch which ID variations for future debugging - doing as I audit
 - [ ] Add patterns for publications mentioned in profiles but missing from base patterns
-- [ ] Test regex patterns with edge cases (abbreviated titles, OCR errors in IDs)
-- [ ] Document which patterns catch which ID variations for future debugging
+
 
 ### Profile Enhancement
 
@@ -14,7 +17,7 @@
  - Which strategies find the most results?
  - Are publication weights actually improving relevant results?
  - Do date ranges need adjustment per profile?
-- [x] Refine the experimental labor-history profile based on test results
+- [x] ~~Refine the experimental labor-history profile based on test results~~
 - [x] Create a "[[profile testing worksheet]]" to systematically evaluate each profile
 - [ ] Add more nuanced weights to early-cinema profile (currently most pubs weighted the same)
 
@@ -65,6 +68,7 @@
 - [ ] Create a "highlights only" output with just the best stuff
 - [ ] Add CSV export for quantitative analysis
 - [ ] Generate citation-ready bibliography format
+- [ ] Remove content analysis from main - it just doesn't work well enough to be worth it
 
 ### Error Handling & Resilience
 
@@ -83,7 +87,6 @@
 
 - [ ] Implement pagination to get more results (currently limited to first page - but be careful, some searches have tens of thousands of results)
 - [ ] Add parallel search execution? (carefully, respecting rate limits)
-- [ ] Create a "deep dive" mode that follows citations/references?
 - [ ] Add cross-film analysis (finding connections between films)
 
 ### Integration Features
@@ -91,7 +94,7 @@
 - [ ] Zotero export format
 - [ ] Direct Internet Archive full page viewing
 - [ ] Integration with other tools & APIs
- - Use MHDL API to query what's held in the library for improvements
+ - Use MHDL API to query what's new
  - Use IA API for ??? something
 - [ ] Export to timeline visualization tools
 
