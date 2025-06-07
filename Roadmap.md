@@ -6,8 +6,8 @@
 - [ ] Audit `base-patterns.js` against actual Lantern item IDs to catch missed publications
   - [x] start with 5 high weighted publications
   - [ ] continue with the next 5 high weighted publications
- - Test regex patterns with edge cases (abbreviated titles, OCR errors in IDs) - doing as I audit
- - Document which patterns catch which ID variations for future debugging - doing as I audit
+  - Test regex patterns with edge cases (abbreviated titles, OCR errors in IDs) - doing as I audit
+  - Document which patterns catch which ID variations for future debugging - doing as I audit
 - [ ] Add patterns for publications mentioned in profiles but missing from base patterns
 
 
@@ -50,7 +50,6 @@
 - [ ] Build a script to analyze all JSON outputs and find:
  - Most common publications per era
  - Which search strategies work best for which types of films
- - Average scores by content type
 - [ ] Create a "treasure tracker" that identifies best finds to understand what makes them valuable
 - [ ] Export findings to improve profiles and weights
 
