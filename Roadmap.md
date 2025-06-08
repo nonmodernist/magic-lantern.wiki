@@ -4,12 +4,12 @@
 ### Publication Pattern Improvements - begun 2025-06-06
 
 - [ ] Audit `base-patterns.js` against actual Lantern item IDs to catch missed publications
-  - [x] start with 5 high weighted publications
+  - [x] ~~start with 5 high weighted publications~~
   - [ ] continue with the next 5 high weighted publications
   - Test regex patterns with edge cases (abbreviated titles, OCR errors in IDs) - doing as I audit
   - Document which patterns catch which ID variations for future debugging - doing as I audit
 - [ ] Add patterns for publications mentioned in profiles but missing from base patterns
-
+- [ ] Clean up the "exhibitors" mess
 
 ### Profile Enhancement
 
@@ -17,9 +17,12 @@
  - Which strategies find the most results?
  - Are publication weights actually improving relevant results?
  - Do date ranges need adjustment per profile?
+   - [x] labor history
+   - [x] early cinema - should retest after brainstorming additional search strategies
+   - [ ] regional reception
 - [x] ~~Refine the experimental labor-history profile based on test results~~
 - [x] Create a "[[profile testing worksheet]]" to systematically evaluate each profile
-- [ ] Add more nuanced weights to early-cinema profile (currently most pubs weighted the same)
+- [x] ~~Add more nuanced weights to early-cinema profile (currently most pubs weighted the same)~~
 
 ### Search Strategy Optimization
 
@@ -37,6 +40,7 @@
 - [x] Basic results viewer (formatted nicer than raw JSON)
 - [x] Profile selector dropdown
 - [ ] "Stop" button for interrupting searches
+- [ ] Enhanced results viewer
 
 ### Technical Decisions
 
@@ -64,17 +68,17 @@
 ### Better Output Options
 
 - [ ] Add markdown report generation (started this in `saveResults`!)
-- [ ] Create a "highlights only" output with just the best stuff
 - [ ] Add CSV export for quantitative analysis
 - [ ] Generate citation-ready bibliography format
 - [x] ~~Remove content analysis from main - it just doesn't work well enough to be worth it~~
+- [ ] Figure out how to track/dedupe syndicated content
 
 ### Error Handling & Resilience
 
 - [ ] Add better recovery from network timeouts
 - [ ] Test interim saves properly (currently running but untested)
 - [ ] Add a resume capability for interrupted corpus runs
-- [ ] Better error messages when Lantern is down
+- [x] ~~Better error messages when Lantern is down~~
 
 ### Documentation & Examples
 
@@ -93,7 +97,7 @@
 - [ ] Zotero export format
 - [ ] Direct Internet Archive full page viewing?
 - [ ] Integration with other tools & APIs
- - Use MHDL API to query what's new
+ - Use MHDL API to query what's new (automate?)
  - Use IA API for ??? something
 - [ ] Export to timeline visualization tools
 
@@ -115,7 +119,6 @@
 
 - [ ] Profile memory usage during large corpus runs
 - [ ] Optimize deduplication algorithm
-- [ ] Figure out how to track/dedupe syndicated content
 - [ ] Consider caching API responses
 - [ ] Add configurable parallel processing?
 
@@ -125,11 +128,11 @@
 - [ ] Create profiles for specific studios?
 - [ ] Era-specific profiles (pre-code, WWII, etc.)?
 - [ ] Genre-specific profiles
-- [ ] Create a "discovery mode" profile for exploratory research
+- [ ] Create a "discovery mode" profile for exploratory research?
 
 ### Algorithm Improvements
 
 - [ ] Experiment with ML-based relevance scoring?
-- [ ] Try fuzzy matching for publication names
+- [ ] Try fuzzy matching for publication names?
 - [ ] Test different scoring algorithms
 - [ ] Consider term frequency analysis in full text
