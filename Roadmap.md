@@ -21,7 +21,7 @@
    - [x] early cinema - should retest after brainstorming additional search strategies
    - [ ] regional reception
 - [x] ~~Refine the experimental labor-history profile based on test results~~
-- [x] Create a "[[profile testing worksheet]]" to systematically evaluate each profile
+- [x] ~~Create a "[[profile testing worksheet]]" to systematically evaluate each profile~~
 - [x] ~~Add more nuanced weights to early-cinema profile (currently most pubs weighted the same)~~
 
 ### Search Strategy Optimization
@@ -54,7 +54,7 @@
 - [ ] Build a script to analyze all JSON outputs and find:
  - Most common publications per era
  - Which search strategies work best for which types of films
-- [ ] Create a "treasure tracker" that identifies best finds to understand what makes them valuable
+- [ ] Create a "[[treasure tracker]]" that identifies best finds to understand what makes them valuable
 - [ ] Export findings to improve profiles and weights
 
 ### Semi-Automated Improvements
@@ -62,7 +62,7 @@
 - [ ] Log searches that find 0 results with their strategies
 - [ ] Track publication frequency to suggest weight adjustments
 - [ ] Identify films that get very few results and analyze why
-- [ ] Build a "profile performance dashboard" showing success rates - what does success look like?
+- [ ] Build a "[[profile performance dashboard]]" showing success rates - what does success look like?
 
 ## 🌟 Quality of Life Improvements
 ### Better Output Options
@@ -83,7 +83,7 @@
 ### Documentation & Examples
 
 - [ ] Add screenshots of sample outputs to README
-- [ ] Write a "Quick Wins" guide showing how to get great results fast
+- [ ] Write a "[[Quick Wins]]" guide showing how to get great results fast
 
 ## 🚀 Future Features (Lower Priority)
 ### Advanced Search Capabilities
