@@ -34,12 +34,13 @@
 ## 🖥️ Desktop App Prototyping
 ### MVP Features
 
-- [x] Simple GUI for CSV file selection (no more command line for basic users!)
-- [x] Progress bar for long-running searches
-- [x] Basic results viewer (formatted nicer than raw JSON)
-- [x] Profile selector dropdown
-- [ ] "Stop" button for interrupting searches
-- [ ] Enhanced results viewer
+- [x] ~~Simple GUI for CSV file selection (no more command line for basic users!)~~
+- [x] ~~Progress bar for long-running searches~~
+- [x] ~~Basic results viewer (formatted nicer than raw JSON)~~
+   - [ ] needs pagination
+- [x] ~~Profile selector dropdown~~
+- [x] ~~"Stop" button for interrupting searches~~
+
 
 ### Technical Decisions
 
