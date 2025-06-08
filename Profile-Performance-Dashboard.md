@@ -205,6 +205,10 @@ Avoid syndicated       | ███████░░░ 71%
 
 Each profile helps discover different unexpected aspects of the same film.
 
+
+***
+
+
 ## 🚀 Next Steps for Development
 
 1. **Define Core Research Profiles**
