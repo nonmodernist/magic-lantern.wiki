@@ -1,13 +1,13 @@
 # Something like a roadmap
 
 ## 🎯 High Priority: Pattern & Profile Refinement
-### Publication Pattern Improvements - begun 2025-06-06
+### Publication Pattern Improvements - DONE!!
 
 - [x] ~~Audit `base-patterns.js` against actual Lantern item IDs to catch missed publications~~
   - [x] ~~start with 5 high weighted publications~~
   - ~~Test regex patterns with edge cases (abbreviated titles, OCR errors in IDs) - doing as I audit~~
   - ~~Document which patterns catch which ID variations for future debugging - doing as I audit~~
-- [ ] Add patterns for publications mentioned in profiles but missing from base patterns
+- [x] ~~Add patterns for publications mentioned in profiles but missing from base patterns~~
 - [x] ~~Clean up the "exhibitors" mess~~
 
 ### Profile Enhancement
