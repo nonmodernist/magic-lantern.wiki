@@ -1,6 +1,151 @@
-# Something like a roadmap
+# Something Like a Magic Lantern Roadmap v2
+*Automated Desktop Research Companion for the Media History Digital Library*
 
-## 🎯 High Priority: Pattern & Profile Refinement
+## 🎯 Core Vision
+Transform Magic Lantern from a command-line tool into an elegant desktop application that brings the aesthetic charm of early cinema journals to modern research workflows.
+
+---
+
+## 🖥️ Desktop App Development (HIGH PRIORITY)
+### Visual Profile Editor ✨
+- [x] Basic profile editor UI started
+- [ ] Complete visual profile configuration:
+  - [ ] Publication weight sliders with period-appropriate styling
+  - [ ] Strategy priority drag-and-drop interface
+  - [ ] Date range visual selectors
+  - [ ] Live preview of how settings affect searches
+- [ ] Save/export profiles from the GUI
+- [ ] Import community profiles feature
+- [ ] "Test Profile" with sample results preview
+
+### Core App Polish
+- [ ] Apply consistent 1901 Optical Magic Lantern Journal theming throughout
+  - [ ] Victorian ornamental borders and dividers
+  - [ ] Period-appropriate typography (Playfair Display, Crimson Text)
+  - [ ] Sepia-toned color palette with brass accents
+  - [ ] Loading screens with vintage projection imagery
+- [ ] Results viewer improvements:
+  - [ ] Pagination for large result sets
+  - [ ] Visual result cards with preview excerpts
+  - [ ] "Treasure" indicators with special styling
+  - [ ] Export to formatted PDF reports
+- [ ] Search progress enhancements:
+  - [ ] Film-by-film progress cards
+  - [ ] Strategy execution visualization
+  - [ ] Estimated time remaining
+  - [ ] Historical film stills as progress backgrounds?
+
+### User Experience
+- [ ] Guided first-run experience
+- [ ] Tooltips explaining each setting in period-appropriate language
+- [ ] Sample CSV with well-known films for testing
+- [ ] "Quick Start" profiles for common research needs
+
+---
+
+## 🌐 Marketing Website (HIGH PRIORITY)
+### Landing Page
+- [ ] Design in same 1901 journal aesthetic
+- [ ] Hero section: "Research at the Speed of Light"
+- [ ] Feature showcase with animated demonstrations
+- [ ] Testimonials section (once we have beta users)
+- [ ] Download button with OS detection
+- [ ] "See it in action" video/GIF demos
+
+### Content Strategy
+- [ ] "What is Magic Lantern?" explainer
+- [ ] Use case examples with before/after workflows
+- [ ] Sample results showcase
+- [ ] Researcher testimonials and case studies
+- [ ] Blog for updates and research tips
+
+### Community Building
+- [ ] Newsletter signup for updates?
+- [ ] Beta tester recruitment form
+- [ ] Profile sharing gallery
+- [ ] User success stories
+
+---
+
+## 📊 Profile & Pattern Refinement (MEDIUM PRIORITY)
+### Testing Framework
+- [ ] Automated profile testing against representative film sets
+- [ ] Performance metrics dashboard in the app
+- [ ] A/B testing different weight configurations
+- [ ] Community feedback mechanism
+
+### Pattern Improvements
+- [ ] Visual pattern tester in the app
+- [ ] OCR error correction suggestions
+- [ ] Publication pattern crowd-sourcing
+
+---
+
+## 🚀 Distribution & Onboarding (MEDIUM PRIORITY)
+### Packaging
+- [ ] Mac app signing and notarization
+- [ ] Windows installer
+- [ ] Auto-update mechanism
+- [ ] Portable version option?
+
+### Documentation
+- [ ] In-app help system with period styling
+- [ ] Video tutorials
+- [ ] Sample research projects
+- [ ] Profile creation guide
+
+---
+
+## 🔄 Feedback Loop System (LOWER PRIORITY)
+### Analytics & Improvement
+- [ ] Optional usage analytics (with consent)
+- [ ] Result quality feedback buttons
+- [ ] Search success tracking
+- [ ] Profile performance metrics
+
+### Community Features
+- [ ] In-app profile sharing
+- [ ] Search strategy recipes
+- [ ] Research collaboration features?
+
+---
+
+## 🎨 Design System (ONGOING)
+### Visual Language
+- [ ] Complete style guide based on 1901 journal
+- [ ] Icon set with period-appropriate imagery
+- [ ] Animation guidelines (subtle, elegant)
+- [ ] Print-ready report templates
+
+### Branding
+- [ ] Logo variations for different contexts
+- [ ] Marketing materials
+- [ ] Social media presence?
+
+---
+
+## 📈 Future Enhancements (BACKLOG)
+### Advanced Features
+- [ ] Batch processing multiple research projects
+- [ ] Search history and saved searches
+- [ ] Collaborative research workspaces
+- [ ] Integration with citation managers
+
+---
+
+## 🎯 Success Metrics
+- **Short term**: 5 beta testers providing feedback
+- **Medium term**: 50 active users, 5+ shared profiles
+- **Long term**: Cited in 3+ academic papers, sustainable community
+
+---
+
+The key shift here is prioritizing the visual, user-friendly aspects that will make Magic Lantern accessible to researchers who aren't comfortable with command lines. The 1901 journal aesthetic should make the tool feel both scholarly and approachable, while the profile editor will democratize the customization that makes the tool powerful.
+
+***
+
+## ✅ Finished
+
 ### Publication Pattern Improvements - DONE!!
 
 - [x] ~~Audit `base-patterns.js` against actual Lantern item IDs to catch missed publications~~
@@ -10,142 +155,10 @@
 - [x] ~~Add patterns for publications mentioned in profiles but missing from base patterns~~
 - [x] ~~Clean up the "exhibitors" mess~~
 
-### Profile Enhancement
-
-- [ ] Test each existing profile with 5-10 representative films and analyze:
- - Which strategies find the most results?
- - Are publication weights actually improving relevant results?
- - Do date ranges need adjustment per profile?
-   - [x] labor history
-   - [x] early cinema - should retest after brainstorming additional search strategies
-   - [ ] regional reception
-- [x] ~~Refine the experimental labor-history profile based on test results~~
-- [x] ~~Create a "[[profile testing worksheet]]" to systematically evaluate each profile~~
-- [x] ~~Add more nuanced weights to early-cinema profile (currently most pubs weighted the same)~~
-
-### Search Strategy Optimization
-
-- [ ] Analyze which strategies consistently return 0 results and consider removing/refining
-- [ ] Add more OCR variant handling to `lib/utils.js` based on common Lantern errors
-- [ ] Expand known stars/remakes data in `utils.js`
-- [ ] Add author name variations beyond the current hardcoded ones
-- [ ] Consider moving known stars and other configurable lists out of `utils` and making it easier for users to set their own (config through CLI?)
-
-***
-
-
-## 🖥️ Desktop App Prototyping
-### MVP Features
+### Desktop App MVP Features
 
 - [x] ~~Simple GUI for CSV file selection (no more command line for basic users!)~~
 - [x] ~~Progress bar for long-running searches~~
 - [x] ~~Basic results viewer (formatted nicer than raw JSON)~~
-   - [ ] needs pagination
 - [x] ~~Profile selector dropdown~~
 - [x] ~~"Stop" button for interrupting searches~~
-
-
-### Technical Decisions
-
-- [ ] Design data flow between Node.js core and GUI
-- [ ] Plan for packaging/distribution (start with just Mac? Windows too?)
-- [ ] Consider how to handle Node.js dependency for non-technical users
-
-***
-
-## 📊 Learning from Results (Feedback Loop)
-### Results Analysis System
-
-- [ ] Build a script to analyze all JSON outputs and find:
- - Most common publications per era
- - Which search strategies work best for which types of films
-- [ ] Create a "[[treasure tracker]]" that identifies best finds to understand what makes them valuable
-- [ ] Export findings to improve profiles and weights
-
-### Semi-Automated Improvements
-
-- [ ] Log searches that find 0 results with their strategies
-- [ ] Track publication frequency to suggest weight adjustments
-- [ ] Identify films that get very few results and analyze why
-- [ ] Build a "[[profile performance dashboard]]" showing success rates - what does success look like?
-
-***
-
-## 🌟 Quality of Life Improvements
-### Better Output Options
-
-- [ ] Add markdown report generation (started this in `saveResults`!)
-- [ ] Add CSV export for quantitative analysis
-- [ ] Generate citation-ready bibliography format
-- [x] ~~Remove content analysis from main - it just doesn't work well enough to be worth it~~
-- [ ] Figure out how to track/dedupe syndicated content
-
-### Error Handling & Resilience
-
-- [ ] Add better recovery from network timeouts
-- [ ] Test interim saves properly (currently running but untested)
-- [ ] Add a resume capability for interrupted corpus runs
-- [x] ~~Better error messages when Lantern is down~~
-
-### Documentation & Examples
-
-- [ ] Add screenshots of sample outputs to README
-- [ ] Write a "[[Quick Wins]]" guide showing how to get great results fast
-
-***
-
-## 🚀 Future Features (Lower Priority)
-### Advanced Search Capabilities
-
-- [ ] Implement pagination to get more results (currently limited to first page - but be careful, some searches have tens of thousands of results)
-- [ ] Add parallel search execution? (carefully, respecting rate limits)
-- [ ] Add cross-film analysis (finding connections between films)
-
-### Integration Features
-
-- [ ] Zotero export format
-- [ ] Direct Internet Archive full page viewing?
-- [ ] Integration with other tools & APIs
- - Use MHDL API to query what's new (automate?)
- - Use IA API for ??? something
-- [ ] Export to timeline visualization tools
-
-### Community Features
-
-- [ ] Profile sharing hub/repository
-- [ ] Crowdsourced publication pattern improvements
-- [ ] Search strategy cookbook
-- [ ] Success stories showcase
-
-***
-
-## 📝 Maintenance & Architecture
-### Code Quality
-
-- [ ] Refactor the main class - it's getting quite large
-- [ ] Move hardcoded values to configuration
-- [ ] Add TypeScript types for better IDE support?
-
-### Performance
-
-- [ ] Profile memory usage during large corpus runs
-- [ ] Optimize deduplication algorithm
-- [ ] Consider caching API responses
-- [ ] Add configurable parallel processing?
-
-***
-
-## 💡 Research & Experimentation
-### New Profile Ideas
-
-- [ ] Create profiles for specific studios?
-- [ ] Era-specific profiles (pre-code, WWII, etc.)?
-- [ ] Genre-specific profiles
-- [ ] Create a "discovery mode" profile for exploratory research?
-
-### Algorithm Improvements
-
-- [ ] Experiment with ML-based relevance scoring?
-- [ ] Try fuzzy matching for publication names?
-- [ ] Test different scoring algorithms
-- [ ] Consider term frequency analysis in full text
