@@ -10,9 +10,9 @@ Transform Magic Lantern from a command-line tool into an elegant desktop applica
 ### Visual Profile Editor ✨
 - [x] Basic profile editor UI started
 - [ ] Complete visual profile configuration:
-  - [ ] Publication weight sliders with period-appropriate styling
-  - [ ] Strategy priority drag-and-drop interface
-  - [ ] Date range visual selectors
+  - [x] Publication weight sliders with period-appropriate styling
+  - [x] Strategy priority drag-and-drop interface
+  - [x] Date range visual selectors
   - [ ] Live preview of how settings affect searches
 - [ ] Save/export profiles from the GUI
 - [ ] Import community profiles feature
