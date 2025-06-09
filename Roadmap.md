@@ -14,9 +14,9 @@ Transform Magic Lantern from a command-line tool into an elegant desktop applica
   - [x] Strategy priority drag-and-drop interface
   - [x] Date range visual selectors
   - [ ] Live preview of how settings affect searches
-- [ ] Save/export profiles from the GUI
+- [x] Save/export profiles from the GUI
 - [ ] Import community profiles feature
-- [ ] "Test Profile" with sample results preview
+- [ ] "Test Profile" with better sample results preview
 
 ### Core App Polish
 - [ ] Apply consistent 1901 Optical Magic Lantern Journal theming throughout
@@ -25,9 +25,9 @@ Transform Magic Lantern from a command-line tool into an elegant desktop applica
   - [ ] Sepia-toned color palette with brass accents
   - [ ] Loading screens with vintage projection imagery
 - [ ] Results viewer improvements:
-  - [ ] Pagination for large result sets - sort of implemented with "view more results" button
+  - [x] Pagination for large result sets - sort of implemented with "view more results" button
   - [x] ~~Visual result cards with preview excerpts~~
-  - [ ] ~~Ability to select specific results for export~~
+  - [x] ~~Ability to select specific results for export~~
   - [ ] Export to formatted PDF reports
 - [ ] Search progress enhancements:
   - [ ] Film-by-film progress cards
@@ -36,16 +36,16 @@ Transform Magic Lantern from a command-line tool into an elegant desktop applica
 
 ### User Experience
 - [ ] Guided first-run experience
-- [ ] Tooltips explaining each setting in period-appropriate language
+- [ ] Tooltips explaining each setting
 - [ ] Sample CSV with well-known films for testing
 - [ ] "Quick Start" profiles for common research needs
 
 ---
 
-## 🌐 Marketing Website (HIGH PRIORITY)
+## 🌐 Website (HIGH PRIORITY)
 ### Landing Page
 - [ ] Design in same 1901 journal aesthetic
-- [ ] Hero section: "Research at the Speed of Light"
+- [ ] Hero section: "Research at the Speed of Lantern Light"
 - [ ] Feature showcase with animated demonstrations
 - [ ] Testimonials section (once we have beta users)
 - [ ] Download button
@@ -113,11 +113,7 @@ Transform Magic Lantern from a command-line tool into an elegant desktop applica
 - [ ] Icon set with period-appropriate imagery
 - [ ] Animation guidelines (subtle, elegant)
 - [ ] Print-ready report templates
-
-### Branding
 - [ ] Logo variations for different contexts
-- [ ] Marketing materials
-- [ ] Social media presence?
 
 ---
 
