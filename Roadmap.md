@@ -25,15 +25,14 @@ Transform Magic Lantern from a command-line tool into an elegant desktop applica
   - [ ] Sepia-toned color palette with brass accents
   - [ ] Loading screens with vintage projection imagery
 - [ ] Results viewer improvements:
-  - [ ] Pagination for large result sets
-  - [ ] Visual result cards with preview excerpts
-  - [ ] "Treasure" indicators with special styling
+  - [ ] Pagination for large result sets - sort of implemented with "view more results" button
+  - [x] Visual result cards with preview excerpts
+  - [ ] Ability to select specific results for export
   - [ ] Export to formatted PDF reports
 - [ ] Search progress enhancements:
   - [ ] Film-by-film progress cards
   - [ ] Strategy execution visualization
   - [ ] Estimated time remaining
-  - [ ] Historical film stills as progress backgrounds?
 
 ### User Experience
 - [ ] Guided first-run experience
@@ -49,7 +48,7 @@ Transform Magic Lantern from a command-line tool into an elegant desktop applica
 - [ ] Hero section: "Research at the Speed of Light"
 - [ ] Feature showcase with animated demonstrations
 - [ ] Testimonials section (once we have beta users)
-- [ ] Download button with OS detection
+- [ ] Download button
 - [ ] "See it in action" video/GIF demos
 
 ### Content Strategy
@@ -70,7 +69,6 @@ Transform Magic Lantern from a command-line tool into an elegant desktop applica
 ## 📊 Profile & Pattern Refinement (MEDIUM PRIORITY)
 ### Testing Framework
 - [ ] Automated profile testing against representative film sets
-- [ ] Performance metrics dashboard in the app
 - [ ] A/B testing different weight configurations
 - [ ] Community feedback mechanism
 
@@ -86,7 +84,6 @@ Transform Magic Lantern from a command-line tool into an elegant desktop applica
 - [ ] Mac app signing and notarization
 - [ ] Windows installer
 - [ ] Auto-update mechanism
-- [ ] Portable version option?
 
 ### Documentation
 - [ ] In-app help system with period styling
@@ -104,7 +101,7 @@ Transform Magic Lantern from a command-line tool into an elegant desktop applica
 - [ ] Profile performance metrics
 
 ### Community Features
-- [ ] In-app profile sharing
+- [ ] In-app profile sharing?
 - [ ] Search strategy recipes
 - [ ] Research collaboration features?
 
@@ -128,7 +125,7 @@ Transform Magic Lantern from a command-line tool into an elegant desktop applica
 ### Advanced Features
 - [ ] Batch processing multiple research projects
 - [ ] Search history and saved searches
-- [ ] Collaborative research workspaces
+- [ ] Collaborative research workspaces?
 - [ ] Integration with citation managers
 
 ---
