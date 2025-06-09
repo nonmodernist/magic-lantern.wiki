@@ -31,6 +31,9 @@
 - [ ] Add author name variations beyond the current hardcoded ones
 - [ ] Consider moving known stars and other configurable lists out of `utils` and making it easier for users to set their own (config through CLI?)
 
+***
+
+
 ## 🖥️ Desktop App Prototyping
 ### MVP Features
 
@@ -48,6 +51,8 @@
 - [ ] Plan for packaging/distribution (start with just Mac? Windows too?)
 - [ ] Consider how to handle Node.js dependency for non-technical users
 
+***
+
 ## 📊 Learning from Results (Feedback Loop)
 ### Results Analysis System
 
@@ -63,6 +68,8 @@
 - [ ] Track publication frequency to suggest weight adjustments
 - [ ] Identify films that get very few results and analyze why
 - [ ] Build a "[[profile performance dashboard]]" showing success rates - what does success look like?
+
+***
 
 ## 🌟 Quality of Life Improvements
 ### Better Output Options
@@ -84,6 +91,8 @@
 
 - [ ] Add screenshots of sample outputs to README
 - [ ] Write a "[[Quick Wins]]" guide showing how to get great results fast
+
+***
 
 ## 🚀 Future Features (Lower Priority)
 ### Advanced Search Capabilities
@@ -108,6 +117,8 @@
 - [ ] Search strategy cookbook
 - [ ] Success stories showcase
 
+***
+
 ## 📝 Maintenance & Architecture
 ### Code Quality
 
@@ -121,6 +132,8 @@
 - [ ] Optimize deduplication algorithm
 - [ ] Consider caching API responses
 - [ ] Add configurable parallel processing?
+
+***
 
 ## 💡 Research & Experimentation
 ### New Profile Ideas
