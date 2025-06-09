@@ -8,7 +8,7 @@ Transform Magic Lantern from a command-line tool into an elegant desktop applica
 
 ## 🖥️ Desktop App Development (HIGH PRIORITY)
 ### Visual Profile Editor ✨
-- [x] Basic profile editor UI started
+- [x] ~~Basic profile editor UI started~~
 - [ ] Complete visual profile configuration:
   - [x] Publication weight sliders with period-appropriate styling
   - [x] Strategy priority drag-and-drop interface
@@ -26,8 +26,8 @@ Transform Magic Lantern from a command-line tool into an elegant desktop applica
   - [ ] Loading screens with vintage projection imagery
 - [ ] Results viewer improvements:
   - [ ] Pagination for large result sets - sort of implemented with "view more results" button
-  - [x] Visual result cards with preview excerpts
-  - [ ] Ability to select specific results for export
+  - [x] ~~Visual result cards with preview excerpts~~
+  - [ ] ~~Ability to select specific results for export~~
   - [ ] Export to formatted PDF reports
 - [ ] Search progress enhancements:
   - [ ] Film-by-film progress cards
