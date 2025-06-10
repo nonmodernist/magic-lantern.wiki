@@ -7,16 +7,6 @@ Transform Magic Lantern from a command-line tool into an elegant desktop applica
 ---
 
 ## 🖥️ Desktop App Development (HIGH PRIORITY)
-### Profile Selection & Display ✨
-
-- [ ] ~~Basic profile editor UI started~~ → Simplify to profile selector
-- [ ] Create clear profile showcase:
-    - [ ] Display what searches each profile runs (with examples)
-    - [ ] Show which publications are prioritized
-    - [ ] "Preview searches" feature showing actual queries for user's films
-    - [ ] Simple overrides only: date range, what else?
-- [ ] Import community profiles feature (keep this!)
-- [ ] ~~Visual profile editor~~ → Link to edit .profile.js files directly
 
 ### Core App Polish
 - [ ] Apply consistent 1901 Optical Magic Lantern Journal theming throughout
@@ -161,3 +151,12 @@ The key shift here is prioritizing the visual, user-friendly aspects that will m
 - [x] ~~Basic results viewer (formatted nicer than raw JSON)~~
 - [x] ~~Profile selector dropdown~~
 - [x] ~~"Stop" button for interrupting searches~~
+
+### Desktop Profile Selection & Display ✨
+
+- [x] ~~Basic profile editor UI started~~ → Simplify to profile selector
+- [x] ~~Create clear profile showcase:~~
+    - [x] ~~Display what searches each profile runs (with examples)~~
+    - [x] ~~Show which publications are prioritized~~
+- [x] Import community profiles feature (keep this!)
+- [x] ~~Visual profile editor~~ → Link to edit .profile.js files directly - this sort of works - a modal pops up with instructions
