@@ -7,16 +7,16 @@ Transform Magic Lantern from a command-line tool into an elegant desktop applica
 ---
 
 ## 🖥️ Desktop App Development (HIGH PRIORITY)
-### Visual Profile Editor ✨
-- [x] ~~Basic profile editor UI started~~
-- [ ] Complete visual profile configuration:
-  - [x] Publication weight sliders with period-appropriate styling
-  - [x] Strategy priority drag-and-drop interface
-  - [x] Date range visual selectors
-  - [ ] Live preview of how settings affect searches
-- [x] Save/export profiles from the GUI
-- [ ] Import community profiles feature
-- [ ] "Test Profile" with better sample results preview
+### Profile Selection & Display ✨
+
+- [ ] ~~Basic profile editor UI started~~ → Simplify to profile selector
+- [ ] Create clear profile showcase:
+    - [ ] Display what searches each profile runs (with examples)
+    - [ ] Show which publications are prioritized
+    - [ ] "Preview searches" feature showing actual queries for user's films
+    - [ ] Simple overrides only: date range, what else?
+- [ ] Import community profiles feature (keep this!)
+- [ ] ~~Visual profile editor~~ → Link to edit .profile.js files directly
 
 ### Core App Polish
 - [ ] Apply consistent 1901 Optical Magic Lantern Journal theming throughout
@@ -28,6 +28,7 @@ Transform Magic Lantern from a command-line tool into an elegant desktop applica
   - [x] Pagination for large result sets - sort of implemented with "view more results" button
   - [x] ~~Visual result cards with preview excerpts~~
   - [x] ~~Ability to select specific results for export~~
+  - [ ] "Fetch Full Text" for selected results (NEW - user initiated)
   - [ ] Export to formatted PDF reports
 - [ ] Search progress enhancements:
   - [ ] Film-by-film progress cards
@@ -35,10 +36,15 @@ Transform Magic Lantern from a command-line tool into an elegant desktop applica
   - [ ] Estimated time remaining
 
 ### User Experience
-- [ ] Guided first-run experience
+- [ ] Simplified onboarding:
+   - [ ] "What are you researching?" → suggests best profile
+   - [ ] Three core profiles with clear use cases
+   - [ ] Advanced section for custom profiles
 - [ ] Tooltips explaining each setting
 - [ ] Sample CSV with well-known films for testing
-- [ ] "Quick Start" profiles for common research needs
+- [ ] **Post-search guidance:** "Now what?" tips for working with results
+
+
 
 ---
 
