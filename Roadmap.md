@@ -13,24 +13,24 @@ Transform Magic Lantern from a command-line tool into an elegant desktop applica
   - [ ] Victorian ornamental borders and dividers
   - [ ] Period-appropriate typography
   - [x] Sepia-toned color palette with brass accents
-  - [ ] Loading screens with vintage projection imagery
 - [ ] Results viewer improvements:
   - [x] Pagination for large result sets - sort of implemented with "view more results" button
   - [x] ~~Visual result cards with preview excerpts~~
   - [x] ~~Ability to select specific results for export~~
-  - [ ] Ability to load previous results into the viewer
+  - [x] Ability to load previous results into the viewer
   - [ ] "Fetch Full Text" for selected results (NEW - user initiated)
   - [ ] Export to formatted PDF reports
 - [x] ~~Search progress enhancement - style console output~~
+- [ ] Design polish and standardization review
 
 ### User Experience
 - [ ] Simplified onboarding:
-   - [ ] "What are you researching?" → suggests best profile
-   - [ ] Three core profiles with clear use cases
+   - [x] ~~Profile selection wizard~~
+   - [ ] Three core profiles with clear use cases - critical reception (reviews), production news, adaptation
    - [ ] Link to documentation for how to build custom profiles
-- [ ] Tooltips explaining each setting
-- [ ] Sample CSV with well-known films for testing
-- [ ] **Post-search guidance:** "Now what?" tips for working with results
+- [x] ~~Tooltips explaining each setting~~
+- ~~[x] Sample CSV with well-known films for testing~~
+- [x] ~~**Post-search guidance:** "Now what?" tips for working with results~~
 
 ---
 
