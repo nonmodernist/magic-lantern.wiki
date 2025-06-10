@@ -11,16 +11,17 @@ Transform Magic Lantern from a command-line tool into an elegant desktop applica
 ### Core App Polish
 - [ ] Apply consistent 1901 Optical Magic Lantern Journal theming throughout
   - [ ] Victorian ornamental borders and dividers
-  - [ ] Period-appropriate typography (Playfair Display, Crimson Text)
-  - [ ] Sepia-toned color palette with brass accents
+  - [ ] Period-appropriate typography
+  - [x] Sepia-toned color palette with brass accents
   - [ ] Loading screens with vintage projection imagery
 - [ ] Results viewer improvements:
   - [x] Pagination for large result sets - sort of implemented with "view more results" button
   - [x] ~~Visual result cards with preview excerpts~~
   - [x] ~~Ability to select specific results for export~~
+  - [ ] Ability to load previous results into the viewer
   - [ ] "Fetch Full Text" for selected results (NEW - user initiated)
   - [ ] Export to formatted PDF reports
-- [ ] Search progress enhancement - style console output - started but need to refine
+- [x] ~~Search progress enhancement - style console output~~
 
 ### User Experience
 - [ ] Simplified onboarding:
@@ -72,29 +73,25 @@ Transform Magic Lantern from a command-line tool into an elegant desktop applica
 
 ## 🚀 Distribution & Onboarding (MEDIUM PRIORITY)
 ### Packaging
-- [ ] Mac app signing and notarization
+- [ ] Mac app ??
 - [ ] Windows installer
 - [ ] Auto-update mechanism
 
 ### Documentation
 - [ ] In-app help system with period styling
-- [ ] Video tutorials
+- [ ] Video tutorials?
 - [ ] Sample research projects
 - [ ] Profile creation guide
 
 ---
 
 ## 🔄 Feedback Loop System (LOWER PRIORITY)
-### Analytics & Improvement
-- [ ] Optional usage analytics (with consent)
-- [ ] Result quality feedback buttons
-- [ ] Search success tracking
-- [ ] Profile performance metrics
-
 ### Community Features
-- [ ] In-app profile sharing?
 - [ ] Search strategy recipes
 - [ ] Research collaboration features?
+
+### Results Analysis
+- [ ] Design a way to analyze search-results.json
 
 ---
 
@@ -110,9 +107,7 @@ Transform Magic Lantern from a command-line tool into an elegant desktop applica
 
 ## 📈 Future Enhancements (BACKLOG)
 ### Advanced Features
-- [ ] Batch processing multiple research projects
-- [ ] Search history and saved searches
-- [ ] Collaborative research workspaces?
+- [ ] Batch processing multiple research projects?
 - [ ] Integration with citation managers
 
 ---
