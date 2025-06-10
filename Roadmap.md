@@ -20,21 +20,16 @@ Transform Magic Lantern from a command-line tool into an elegant desktop applica
   - [x] ~~Ability to select specific results for export~~
   - [ ] "Fetch Full Text" for selected results (NEW - user initiated)
   - [ ] Export to formatted PDF reports
-- [ ] Search progress enhancements:
-  - [ ] Film-by-film progress cards
-  - [ ] Strategy execution visualization
-  - [ ] Estimated time remaining
+- [ ] Search progress enhancement - style console output - started but need to refine
 
 ### User Experience
 - [ ] Simplified onboarding:
    - [ ] "What are you researching?" → suggests best profile
    - [ ] Three core profiles with clear use cases
-   - [ ] Advanced section for custom profiles
+   - [ ] Link to documentation for how to build custom profiles
 - [ ] Tooltips explaining each setting
 - [ ] Sample CSV with well-known films for testing
 - [ ] **Post-search guidance:** "Now what?" tips for working with results
-
-
 
 ---
 
@@ -52,7 +47,7 @@ Transform Magic Lantern from a command-line tool into an elegant desktop applica
 - [ ] Use case examples with before/after workflows
 - [ ] Sample results showcase
 - [ ] Researcher testimonials and case studies
-- [ ] Blog for updates and research tips
+- [ ] Blog for updates and research tips?
 
 ### Community Building
 - [ ] Newsletter signup for updates?
