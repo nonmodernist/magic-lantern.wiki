@@ -17,8 +17,8 @@ Transform Magic Lantern from a command-line tool into an elegant desktop applica
   - [x] Pagination for large result sets - sort of implemented with "view more results" button
   - [x] ~~Visual result cards with preview excerpts~~
   - [x] ~~Ability to select specific results for export~~
-  - [x] Ability to load previous results into the viewer
-  - [ ] "Fetch Full Text" for selected results (NEW - user initiated)
+  - [x] ~~Ability to load previous results into the viewer~~
+  - [ ] "Fetch Full Text" for selected results
   - [ ] Export to formatted PDF reports
 - [x] ~~Search progress enhancement - style console output~~
 - [ ] Design polish and standardization review
@@ -29,7 +29,7 @@ Transform Magic Lantern from a command-line tool into an elegant desktop applica
    - [ ] Three core profiles with clear use cases - critical reception (reviews), production news, adaptation
    - [ ] Link to documentation for how to build custom profiles
 - [x] ~~Tooltips explaining each setting~~
-- ~~[x] Sample CSV with well-known films for testing~~
+- [x] ~~Sample CSV with well-known films for testing~~
 - [x] ~~**Post-search guidance:** "Now what?" tips for working with results~~
 
 ---
