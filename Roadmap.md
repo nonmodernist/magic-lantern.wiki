@@ -10,7 +10,6 @@ Transform Magic Lantern from a command-line tool into an elegant desktop applica
 
 ### Core App Polish
 - [ ] Apply consistent 1901 Optical Magic Lantern Journal theming throughout
-  - [ ] Victorian ornamental borders and dividers
   - [ ] Period-appropriate typography
   - [x] Sepia-toned color palette with brass accents
 - [ ] Results viewer improvements:
@@ -20,6 +19,7 @@ Transform Magic Lantern from a command-line tool into an elegant desktop applica
   - [x] ~~Ability to load previous results into the viewer~~
   - [ ] "Fetch Full Text" for selected results
   - [ ] Export to formatted PDF reports
+  - [x] ~~Back to top button~~
 - [x] ~~Search progress enhancement - style console output~~
 - [ ] Design polish and standardization review
 
