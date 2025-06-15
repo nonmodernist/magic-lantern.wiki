@@ -108,7 +108,7 @@ node core/magic-lantern-v5.js films.csv --profile=general-reception --corpus=med
 
 ### 4. Understanding Your Results
 
-The JSON output will show reviews ranked by [score](https://github.com/nonmodernist/magic-lantern/blob/main/docs/SCORING.md):
+Your top search results will be saved in a JSON file, ranked by [score](https://github.com/nonmodernist/magic-lantern/blob/main/docs/SCORING.md):
 
 ```json
 [
@@ -176,9 +176,8 @@ The JSON output will show reviews ranked by [score](https://github.com/nonmodern
         "fullTextFetchedAt": null
       },
     }
-  ]
-}
-]
+
+[...more results...]
 ```
 
 ## Search Strategies Used
